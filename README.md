@@ -19,6 +19,33 @@
 
 ---
 
+## 🚀 Featured Project
+
+<table width="100%">
+  <tr>
+    <td valign="top" width="45%">
+      <a href="https://github.com/Kourosh-Sarhadi/lstm-rainfall-runoff-camels">
+        <img src="https://raw.githubusercontent.com/Kourosh-Sarhadi/lstm-rainfall-runoff-camels/main/results/figures/fig13_hydrographs_all_models.png" width="100%" alt="Observed and simulated daily streamflow of GR4J, XGBoost and LSTM in two basins" />
+      </a>
+    </td>
+    <td valign="top" width="55%">
+      <h3><a href="https://github.com/Kourosh-Sarhadi/lstm-rainfall-runoff-camels">Daily Rainfall-Runoff Modelling: LSTM vs XGBoost vs GR4J</a></h3>
+      <p>
+        One regional LSTM trained on 20 CAMELS-US basins (gridMET weather, USGS discharge up to 2025), compared with a regional XGBoost model and GR4J + CemaNeige calibrated per basin, on a 20-year test period (2006-2025).
+      </p>
+      <ul>
+        <li>Median test NSE: <b>0.73</b> LSTM, 0.67 XGBoost, 0.63 GR4J</li>
+        <li>Ungauged basins tested with 5-fold spatial cross-validation</li>
+        <li>Single LSTM cells track snowpack and soil moisture (median r = 0.91 for snow)</li>
+      </ul>
+      <a href="https://github.com/Kourosh-Sarhadi/lstm-rainfall-runoff-camels"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github" /></a>
+      <a href="https://lstm-rainfall-runoff-camels.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Dashboard-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 👨🏻‍💻 Technical Expertise
 
 🐍 I use **Python** for data analysis, scripting, and building predictive models, particularly for processing and analyzing hydrological datasets.
@@ -75,6 +102,9 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![GIS](https://img.shields.io/badge/GIS-4CAF50?style=for-the-badge&logo=qgis&logoColor=white)
