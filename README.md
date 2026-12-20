@@ -19,9 +19,29 @@
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <table width="100%">
+  <tr>
+    <td valign="top" width="45%">
+      <a href="https://github.com/Kourosh-Sarhadi/river-nitrate-sensors">
+        <img src="https://raw.githubusercontent.com/Kourosh-Sarhadi/river-nitrate-sensors/main/results/figures/cq_hysteresis_flushing.png" width="100%" alt="Storm-event hysteresis and flushing indices of nitrate at 39 US rivers" />
+      </a>
+    </td>
+    <td valign="top" width="55%">
+      <h3><a href="https://github.com/Kourosh-Sarhadi/river-nitrate-sensors">River Nitrate from High-Frequency Sensors</a></h3>
+      <p>
+        15-minute and daily nitrate records from 52 USGS optical sensor sites, used to study storm-event concentration-discharge behaviour, compare WRTDS, XGBoost and a regional LSTM for daily prediction, and measure the error of annual loads estimated from monthly samples.
+      </p>
+      <ul>
+        <li>7,752 storm events: in most Midwest rivers nitrate peaks after discharge, and C-Q slopes rise with tile-drained cropland</li>
+        <li>Median KGE on the last three years: <b>0.73</b> LSTM, 0.67 XGBoost, 0.48 WRTDS (also tested at sites without sensors)</li>
+        <li>Annual loads from monthly samples: median error 5% with interpolation, 9% with WRTDS, which can fail badly in small flashy streams</li>
+      </ul>
+      <a href="https://github.com/Kourosh-Sarhadi/river-nitrate-sensors"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github" /></a>
+      <a href="https://river-nitrate-sensors.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Dashboard-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
+    </td>
+  </tr>
   <tr>
     <td valign="top" width="45%">
       <a href="https://github.com/Kourosh-Sarhadi/lstm-rainfall-runoff-camels">
